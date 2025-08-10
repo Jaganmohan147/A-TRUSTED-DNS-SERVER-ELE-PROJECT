@@ -1,0 +1,209 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>A TRUSTED DNS SERVER WITH CISCO ROUTER </title>
+
+<!-- Google Font -->
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;500;700&display=swap" rel="stylesheet">
+
+<style>
+/* General Styling */
+body {
+  margin: 0;
+  font-family: 'Poppins', sans-serif;
+  background: linear-gradient(135deg, #0a0f29, #1a1f47);
+  color: #ffffff;
+  scroll-behavior: smooth;
+}
+
+/* Sidebar Styling */
+.sidebar {
+  height: 100%;
+  width: 230px;
+  position: fixed;
+  top: 0;
+  left: 0;
+  background: rgba(15, 23, 42, 0.95);
+  padding-top: 25px;
+  box-shadow: 3px 0 8px rgba(0,0,0,0.5);
+}
+
+.sidebar h2 {
+  text-align: center;
+  font-weight: 700;
+  font-size: 1.4em;
+  color: #00e5ff;
+  margin-bottom: 20px;
+}
+
+.sidebar a {
+  display: block;
+  padding: 12px 20px;
+  color: #cfd8dc;
+  text-decoration: none;
+  font-weight: 500;
+  transition: 0.3s;
+}
+
+.sidebar a:hover {
+  background: #00e5ff;
+  color: #0a0f29;
+  border-radius: 4px;
+}
+
+/* Content Styling */
+.content {
+  margin-left: 250px;
+  padding: 30px;
+}
+
+section {
+  min-height: 100vh;
+  padding-top: 40px;
+}
+
+h1 {
+  color: #00e5ff;
+  border-bottom: 2px solid #00e5ff;
+  padding-bottom: 5px;
+}
+
+/* Image Styling */
+img {
+  max-width: 100%;
+  border: 3px solid #00e5ff;
+  border-radius: 8px;
+  margin-top: 15px;
+}
+
+/* Smooth section appearance */
+section {
+  opacity: 0;
+  transform: translateY(30px);
+  transition: all 0.7s ease;
+}
+section.visible {
+  opacity: 1;
+  transform: translateY(0);
+}
+</style>
+</head>
+<body>
+
+<!-- Sidebar -->
+<div class="sidebar">
+  <h2>A TRUSTRED DNS SERVER WITH CISCO ROUTER</h2>
+  <a href="#abstract">Abstract</a>
+  <a href="#introduction">Introduction</a>
+  <a href="#proposed">Proposed System</a>
+  <a href="#existing">Existing System</a>
+  <a href="#technology">Technology</a>
+  <a href="#screenshot">Screenshot</a>
+  <a href="#team">Team Mates</a>
+</div>
+
+<!-- Content -->
+<div class="content">
+  <section id="abstract">
+    <h1>Abstract</h1>
+    <p>In modern computer networks, the Domain Name System (DNS) plays a critical role in translating human-readable domain names into machine-readable IP addresses. However, DNS servers can become vulnerable to attacks such as DNS spoofing, cache poisoning, and unauthorized access. This project aims to design and implement a Trusted DNS Server within Cisco Packet Tracer that ensures secure name resolution and controlled access to network resources. By combining DNS configuration with network access controls, the system prevents unauthorized devices from resolving or accessing specific resources, thus enhancing overall network security</p>
+  </section>
+
+  <section id="introduction">
+    <h1>Introduction</h1>
+    <p>The DNS is often referred to as the "phonebook of the internet." While indispensable, it is also a frequent target for attackers. An unprotected DNS server can be exploited to redirect traffic, disrupt services, or gain unauthorized access to sensitive data. In educational and organizational environments, ensuring that only trusted clients can query DNS services is essential for protecting internal resources. Cisco Packet Tracer provides a simulation platform to model, configure, and test such secure DNS implementations without the need for physical equipment.</p>
+  </section>
+
+  <section id="proposed">
+    <h1>Proposed System</h1>
+    <p>The proposed system involves creating a Trusted DNS Server in Cisco Packet Tracer that:
+
+Serves as the primary name resolution point for the network.
+
+Restricts DNS queries to authorized devices only.
+
+Combines DNS configuration with port security or access control lists to ensure that unauthorized PCs cannot resolve or access protected resources.
+
+Optionally integrates VLAN-based segmentation to further isolate untrusted devices from critical services.
+
+Key features:
+
+Authentication by MAC/IP for DNS access.
+
+Blocking suspicious devices from accessing DNS services.
+
+Preventing specific PCs from resolving or accessing sensitive domain names.</p>
+  </section>
+
+  <section id="existing">
+    <h1>Existing System</h1>
+    <p>In many basic network setups, DNS servers are openly accessible to all devices within the network. These configurations:
+
+Do not restrict which devices can query the DNS.
+
+Lack logging or monitoring of suspicious DNS requests.
+
+Cannot filter or block requests for specific domains from specific clients.
+This leaves the network vulnerable to:
+
+Unauthorized devices accessing internal domains.
+
+DNS spoofing and redirection attacks.
+
+Data exfiltration through DNS tunneling.</p>
+  </section>
+
+  <section id="technology">
+    <h1>Technology</h1>
+    <p>Cisco Packet Tracer: Network simulation environment for configuring routers, switches, PCs, and servers.
+
+DNS Server Configuration: To map hostnames to IP addresses for internal network use.
+
+Port Security: To limit access based on MAC addresses.
+
+Access Control Lists (ACLs): To allow or deny DNS requests or HTTP traffic to sensitive sites.
+
+VLAN Segmentation: To separate trusted and untrusted devices.
+
+HTTP Server (Optional): To host a sample protected website for testing DNS filtering.</p>
+  </section>
+
+  <section id="screenshot">
+    <h1>Screenshot</h1>
+    <img src="bg.jpg" alt="Screenshot">
+  </section>
+
+  <section id="team">
+    <h1>Team Mates</h1>
+    <ul>
+      <li>Abdul Sharmila - Y233258092--(TEAM LEADER)</li>
+  <li>Borra Naga Phaneendra Kumar - Y233258067</li>
+  <li>Bolla Prashanth Raju - Y233258066</li>
+  <li>Yenumula Naga Sravani - Y233258102</li>
+  <li>Javvadi Naga Babu - Y233258070</li>
+  <li>Vemana Vera Venkata Naga Mallikarjuna Rao - Y233258098</li>    </ul>
+  </section>
+</div>
+
+<!-- Animation Script -->
+<script>
+const sections = document.querySelectorAll("section");
+
+function revealSections() {
+  const triggerBottom = window.innerHeight * 0.85;
+  sections.forEach(sec => {
+    const sectionTop = sec.getBoundingClientRect().top;
+    if(sectionTop < triggerBottom) {
+      sec.classList.add("visible");
+    }
+  });
+}
+
+window.addEventListener("scroll", revealSections);
+revealSections();
+</script>
+
+</body>
+</html>
